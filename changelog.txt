@@ -1,0 +1,9 @@
+Nexus Client (Bedrock update)1.5
+- Braço longo removido
+- Coordenadas agora são exibidas(Créditos @m4theuswtfvkkj)
+- Novo pacote de skins de natal
+- Minha skin de natal tá disponível também:)
+- Skin do Steve Atualizada
+- Novo Panorama
+- Nova tela inicial 
+  Changelog by miguelrs2025__
