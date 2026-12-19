@@ -5,5 +5,8 @@ Nexus Client (Bedrock update)1.5
 - Minha skin de natal tá disponível também:)
 - Skin do Steve Atualizada
 - Novo Panorama
-- Nova tela inicial 
+- Nova tela inicial
+- Novos controles
+- nova hotbar
+- Feliz Natal:)
   Changelog by miguelrs2025__
