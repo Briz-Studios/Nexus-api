@@ -1,1 +1,1 @@
-Nexus Client {1.7} "https://www.dropbox.com/scl/fi/goes5cbgdpj0u7j3eyuuh/Nexus-Client-1.5.apk?rlkey=y2jtgqb9h7rqpbdsy4g7m9qu7&st=lnod6bc4&dl=1"
+Nexus Client {1.6} "https://www.dropbox.com/scl/fi/goes5cbgdpj0u7j3eyuuh/Nexus-Client-1.5.apk?rlkey=y2jtgqb9h7rqpbdsy4g7m9qu7&st=lnod6bc4&dl=1"
