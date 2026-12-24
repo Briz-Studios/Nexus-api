@@ -1,1 +1,1 @@
-Nexus Client {1.8} "HTTPS://Link"
+Nexus Client {1.6} "HTTPS://Link"
