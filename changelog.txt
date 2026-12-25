@@ -1,12 +1,47 @@
-Nexus Client (Bedrock update)1.5
-- Braço longo removido
-- Coordenadas agora são exibidas(Créditos @m4theuswtfvkkj)
-- Novo pacote de skins de natal
-- Minha skin de natal tá disponível também:)
-- Skin do Steve Atualizada
-- Novo Panorama
-- Nova tela inicial
-- Novos controles
-- nova hotbar
-- Feliz Natal:)
-  Changelog by miguelrs2025__
+Nexus Client 1.6
+Nexus Client Mods: changelog (até a 1.6)
+
+Menu
+
+• Botão NEXUS roxo neon, pequeno, no canto superior esquerdo (depois deslocado pra direita).
+• Painel deitado, com abas que rolam pro lado.
+• Painel com fundo roxo neon, blocos com borda neon e fonte monoespaçada em negrito.
+• Aba Person com 5 temas de cor (roxo neon, azul, verde, vermelho e branco). A escolha fica salva.
+• Aba Todos com CPS e importar música.
+• Aba Créditos com a licença da música, os créditos de Erokia e o link do autor.
+
+Mira
+
+• Vários estilos (Básica bloqueada, Cruz, Ponto, Círculo, Sniper, Xis, Quadrado), mais o modo RGB.
+• Mira centralizada na área do jogo.
+• A escolha fica salva.
+
+Música
+
+• Importar músicas do armazenamento, com nome e arquivo na lista.
+• Tocar e pausar. A música da aba toca em loop até você escolher outra.
+• Apagar com dois toques (Apagar 2x).
+• Música de fundo que toca com o jogo aberto, em loop, usando o Minecraft-Ambient.mp3. Se o arquivo não existir, baixa do Dropbox. Fica ligada por padrão, e dá pra desligar na aba Todos.
+
+HUD
+
+• CPS arrastável, com contagem de cliques.
+
+Studio (gravação)
+
+• Gravar a tela em .mp4, salvo em Movies/NexusStudio no armazenamento principal.
+• Microfone, ligado e desligado pelo botão. Pede permissão ao ligar.
+• Pergunta de confirmação antes de encerrar, com as cores do painel.
+• Aviso na tela quando a gravação começa, é salva ou dá erro.
+
+Atualização
+
+• Verificador de versão ao abrir o jogo (compara com o versao.txt no GitHub).
+• Janela nativa, sem WebView, com botões Baixar e Fechar. Ainda aguardando o teste com a versão 1.7.
+
+Ajustes do client
+
+• Login do Discord não aparece mais ao abrir o jogo.
+- Feliz Natal!!!!!:)
+-Algumas correções de bugs
+  Changelog by Claude & Miguelrs2025__
