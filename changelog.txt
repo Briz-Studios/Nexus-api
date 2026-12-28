@@ -1,47 +1,15 @@
-Nexus Client 1.6
-Nexus Client Mods: changelog (até a 1.6)
-
-Menu
-
-• Botão NEXUS roxo neon, pequeno, no canto superior esquerdo (depois deslocado pra direita).
-• Painel deitado, com abas que rolam pro lado.
-• Painel com fundo roxo neon, blocos com borda neon e fonte monoespaçada em negrito.
-• Aba Person com 5 temas de cor (roxo neon, azul, verde, vermelho e branco). A escolha fica salva.
-• Aba Todos com CPS e importar música.
-• Aba Créditos com a licença da música, os créditos de Erokia e o link do autor.
-
-Mira
-
-• Vários estilos (Básica bloqueada, Cruz, Ponto, Círculo, Sniper, Xis, Quadrado), mais o modo RGB.
-• Mira centralizada na área do jogo.
-• A escolha fica salva.
-
-Música
-
-• Importar músicas do armazenamento, com nome e arquivo na lista.
-• Tocar e pausar. A música da aba toca em loop até você escolher outra.
-• Apagar com dois toques (Apagar 2x).
-• Música de fundo que toca com o jogo aberto, em loop, usando o Minecraft-Ambient.mp3. Se o arquivo não existir, baixa do Dropbox. Fica ligada por padrão, e dá pra desligar na aba Todos.
-
-HUD
-
-• CPS arrastável, com contagem de cliques.
-
-Studio (gravação)
-
-• Gravar a tela em .mp4, salvo em Movies/NexusStudio no armazenamento principal.
-• Microfone, ligado e desligado pelo botão. Pede permissão ao ligar.
-• Pergunta de confirmação antes de encerrar, com as cores do painel.
-• Aviso na tela quando a gravação começa, é salva ou dá erro.
-
-Atualização
-
-• Verificador de versão ao abrir o jogo (compara com o versao.txt no GitHub).
-• Janela nativa, sem WebView, com botões Baixar e Fechar. Ainda aguardando o teste com a versão 1.7.
-
-Ajustes do client
-
-• Login do Discord não aparece mais ao abrir o jogo.
-- Feliz Natal!!!!!:)
--Algumas correções de bugs
-  Changelog by Claude & Miguelrs2025__
+Nexus Client 1.7
+Part I
+• Relógio e bateria: caixa arrastável na aba HUD, ligada e desligada pelo botão.
+• Cursor do mouse: o creeper acompanha o mouse. Liga e desliga pela aba HUD.
+• RGB do painel: opção na aba Person que deixa a borda do painel mudando de cor.
+• Volume em %: botões -10% e +10% na aba Todos, começando em 40%.
+• Playlist de fundo: as músicas importadas tocam em sequência, em loop, quando você tem músicas na lista.
+• Gravação: duas opções separadas, Gravar sem microfone e Gravar com microfone, com a escolha marcada por ●. Os botões de gravar e encerrar estão marcados como Beta.
+• Tela inicial: "By miguelrs2025__" em vermelho acima do botão Jogar, e o título agora é Nexus Client 1.7.
+By Claude
+Part II
+- Céu personalizado
+- FOV alto (FINALMENTEEEEEE)
+- Créditos dos dois últimos(m4theuskkj)
+By miguelrs2025__
